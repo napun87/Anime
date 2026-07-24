@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/yamatiozuke-spec/VezyraHubMainBloxFruit.lua/refs/heads/main/VezyraHubMainBloxFruit.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/NyxaSylph/Vellure/refs/heads/main/Loader"))()
