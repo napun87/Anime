@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/NyxaSylph/Vellure/refs/heads/main/Loader"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=valia"))()
