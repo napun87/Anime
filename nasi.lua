@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/JualNasiRendang/loader/refs/heads/main/main.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=nasihub"))()
